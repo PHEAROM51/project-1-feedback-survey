@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SGA Improvement Survey</title>
+  </head>
+
+  <body>
+    <h1 id="title">SGA Student Feedback Survey</h1>
+    <p id="description">Help the Student Government Association (SGA) improve for the 2026-2027 academic year.</p>
+
+    <form id="survey-form">
+        <label id="name-label" for="name">Full Name:</label><br>
+        <input type="text" id="name" required placeholder="Enter your name"><br><br>
+
+        <label id="email-label" for="email">Student Email:</label><br>
+        <input type="email" id="email" required placeholder="yourname@mail.fhsu.edu"><br><br>
+
+        <label id="number-label" for="number">Rate SGA's impact this year (1 = Low, 10 = High):</label><br>
+        <input type="number" id="number" min="1" max="10" placeholder="5"><br><br>
+
+        <label for="dropdown">What is your current student status?</label><br>
+        <select id="dropdown" required>
+            <option disabled selected value="">Select status</option>
+            <option value="on-campus">On-Campus Student</option>
+            <option value="online">Online/FHSU Online</option>
+            <option value="transfer">Transfer Student</option>
+            <option value="intl">International Student</option>
+        </select><br><br>
+
+        <p>In your opinion, what went WELL this year?</p>
+        <input type="radio" id="events" name="success" value="events" checked>
+        <label for="events">Campus Social Events</label><br>
+        <input type="radio" id="advocacy" name="success" value="advocacy">
+        <label for="advocacy">Student Advocacy & Policy</label><br>
+        <input type="radio" id="funding" name="success" value="funding">
+        <label for="funding">Club & Organization Funding</label><br><br>
+
+        <p>How do you prefer to receive SGA updates?</p>
+        <input type="radio" id="social" name="comm" value="social">
+        <label for="social">Instagram/Social Media</label><br>
+        <input type="radio" id="email-list" name="comm" value="email">
+        <label for="email-list">Direct Email Newsletters</label><br><br>
+
+        <p>What would you like to see MORE of next year? (Select all that apply):</p>
+        <input type="checkbox" id="workshops" name="wants" value="workshops">
+        <label for="workshops">Leadership Workshops</label><br>
+        <input type="checkbox" id="transparency" name="wants" value="transparency">
+        <label for="transparency">Transparency in SGA Voting</label><br>
+        <input type="checkbox" id="community" name="wants" value="community">
+        <label for="community">Community Service Projects</label><br>
+        <input type="checkbox" id="amenities" name="wants" value="amenities">
+        <label for="amenities">Campus Facility Upgrades</label><br><br>
+
+        <p>Which areas need the most IMPROVEMENT for next year?</p>
+        <input type="checkbox" id="outreach" name="improve" value="outreach">
+        <label for="outreach">Student Outreach</label><br>
+        <input type="checkbox" id="diversity" name="improve" value="diversity">
+        <label for="diversity">Diversity & Inclusion Initiatives</label><br>
+        <input type="checkbox" id="meetings" name="improve" value="meetings">
+        <label for="meetings">Meeting Accessibility</label><br><br>
+
+        <label for="one-word">Describe SGA's performance this year in one word:</label><br>
+        <input type="text" id="one-word" placeholder="Progressive, slow, etc."><br><br>
+
+        <label for="comments">What specific change should we make next year to better serve students?</label><br>
+        <textarea id="comments" rows="5" cols="45" placeholder="Share your suggestions here..."></textarea><br><br>
+
+        <button type="submit" id="submit">Submit Feedback</button>
+    </form>
+  </body>
+</html>
